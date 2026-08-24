@@ -1,0 +1,26 @@
+========= talker 输出（5秒）=========
+[37;1m2026-08-24 20:44:14.070 [31;1m[[37;1mRTPS_TRANSPORT_SHM[31;1m Error] [37mFailed to create segment 91bb333a77b47493: Permission denied[34;1m -> Function [36mcompute_per_allocation_extra_size[m
+[37;1m2026-08-24 20:44:14.071 [31;1m[[37;1mRTPS_TRANSPORT_SHM[31;1m Error] [37mFailed to create Shared Memory Manager for domain fastrtps: Permission denied[34;1m -> Function [36mcreate[m
+[37;1m2026-08-24 20:44:14.071 [31;1m[[37;1mRTPS_PARTICIPANT[31;1m Error] [37mUnable to Register SHM Transport. SHM Transport is not supported in the current platform.[34;1m -> Function [36mRTPSParticipantImpl[m
+[INFO] [1787575455.095279161] [talker]: Publishing: 'Hello World: 1'
+[INFO] [1787575456.095266477] [talker]: Publishing: 'Hello World: 2'
+[INFO] [1787575457.095275451] [talker]: Publishing: 'Hello World: 3'
+[INFO] [1787575458.095258913] [talker]: Publishing: 'Hello World: 4'
+[INFO] [1787575458.924384776] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+========= 环境与版本 =========
+Ubuntu: Ubuntu 24.04.4 LTS
+ROS2: Jazzy
+g++: g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+CMake: cmake version 3.28.3
+========= listener 输出（5秒）=========
+[INFO] [1787575482.387678039] [listener]: I heard: [Hello World: 3]
+[INFO] [1787575483.387635243] [listener]: I heard: [Hello World: 4]
+[INFO] [1787575484.387564401] [listener]: I heard: [Hello World: 5]
+[INFO] [1787575485.387662599] [listener]: I heard: [Hello World: 6]
+[INFO] [1787575486.247782317] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+========= talker 后台同期输出 =========
+[INFO] [1787575480.387430569] [talker]: Publishing: 'Hello World: 1'
+[INFO] [1787575481.387408328] [talker]: Publishing: 'Hello World: 2'
+[INFO] [1787575482.387409739] [talker]: Publishing: 'Hello World: 3'
+[INFO] [1787575483.387410536] [talker]: Publishing: 'Hello World: 4'
+[INFO] [1787575484.387382295] [talker]: Publishing: 'Hello World: 5'
